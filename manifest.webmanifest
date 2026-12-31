@@ -1,0 +1,21 @@
+{
+  "name": "Thimble Garden",
+  "short_name": "Thimble Garden",
+  "start_url": "./",
+  "display": "standalone",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "portrait",
+  "background_color": "#9ccf74",
+  "theme_color": "#9ccf74",
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
